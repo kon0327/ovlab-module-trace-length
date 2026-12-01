@@ -1,0 +1,7 @@
+include extension.json README.md pyproject.toml setup.py MANIFEST.in
+recursive-include configs *
+recursive-include src *.py *.json
+recursive-include tests *
+global-exclude *.pyc
+global-exclude __pycache__
+include ORIGIN.md

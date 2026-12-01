@@ -1,0 +1,25 @@
+{
+  "schema_version": "ovlab.extension/v1",
+  "id": "trace-length",
+  "category": "module",
+  "version": "1.0.0",
+  "description": "Weighted accepted action count with an explicit method, unit and configuration.",
+  "sources": {},
+  "providers": {
+    "weighted-steps": {
+      "kind": "metric",
+      "api_version": "1",
+      "entrypoint": "ovlab_trace_length.plugin:plugin",
+      "runtime_status": "implemented",
+      "sources": []
+    }
+  },
+  "configs": {
+    "root": "configs",
+    "templates": {
+      "metric": [
+        "default.yaml"
+      ]
+    }
+  }
+}
