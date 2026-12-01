@@ -16,6 +16,13 @@ remain OVLAB services.
 - SDK dependencies: OVLAB `>=0.2.0,<0.3`. Runtime code uses the public metric
   evaluator contracts; control imports use only the lightweight metric SDK.
 
+The end-to-end Docker pipeline requires the packaged-resource installer added
+in OVLAB commit `4aa701795de9c327df7ccf22f8d59e8105d54528` (or a qualified release
+containing that fix). Use a framework checkout containing it; the current CI
+framework pin includes it. SDK version bounds describe provider compatibility;
+they do not identify every feature in an unreleased framework development line.
+The project source pin and exact framework commit remain separate identities.
+
 ## Register in OVLAB
 
 Start with a configured OVLAB CPU policy/benchmark example (or your own compatible

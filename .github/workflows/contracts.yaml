@@ -17,7 +17,7 @@ jobs:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
         with:
           repository: kon0327/ovlab
-          ref: e6ff5f8eab4a628271925c26289a4458dc6911cb
+          ref: 33a7dea1d96f4311a66cf5196d5ae3c6a1cce130
           path: ovlab-sdk
           persist-credentials: false
       - name: Install pinned CPU gate dependencies
